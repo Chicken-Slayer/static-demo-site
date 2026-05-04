@@ -1,24 +1,17 @@
 body {
-    background-color: beige;
+    background-image: linear-gradient(to left, beige, orange);
     font-family: Arial, Helvetica, sans-serif;
 }
 
-.topnav {
-    background-color: burlywood;
-    overflow: auto;
-    width: 100%;
-}
-
 .sidenav {
-  height: 100%; /* Full-height: remove this if you want "auto" height */
-  width: 160px; /* Set the width of the sidebar */
-  position: fixed; /* Fixed Sidebar (stay in place on scroll) */
-  z-index: 1; /* Stay on top */
-  top: 0; /* Stay at the top */
+  height: 100%; 
+  width: 160px;
+  position: fixed;
+  z-index: 1;
+  top: 0;
   left: 0;
-  background-color: #ff8c37; /* Black */
-  overflow-x: hidden; /* Disable horizontal scroll */
-  padding-top: 0px;
+  background-color: #ff8c37;
+  overflow-x: hidden;
 }
 
 .sidenav a{
@@ -29,18 +22,16 @@ body {
   display: block;
 }
 
-.logo {
-    padding: 0px;
-    top: 0; 
-    left: 10px;
-}
-
 @media screen and (max-height: 450px) {
   .sidenav {padding-top: 15px;}
   .sidenav a {font-size: 18px;}
 }
 
 .main {
-  margin-left: 160px; /* Same as the width of the sidebar */
+  margin-left: 160px;
   padding: 0px 10px;
+}
+
+.ultratitle {
+  color: white;
 }
